@@ -13,3 +13,7 @@ README.html
 !data/raw/calendar/
 !data/raw/closures/
 !data/raw/weather/
+# County background source files already committed in 8363e28; keep renamed versions tracked.
+!data/raw/county_background/
+# Local research and planning notes
+/research/

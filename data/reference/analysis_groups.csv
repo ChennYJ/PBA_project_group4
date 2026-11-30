@@ -1,0 +1,12 @@
+county,main_group,early_launch_sensitivity_group,original_sample_group,first_tpass_date,regional_tpass_date,prior_integrated_pass_status,reason
+臺北市,comparison,comparison,comparison,2023-07-01,2023-07-01,confirmed,Existing integrated Taipei-New Taipei pass; upgraded on July 1
+新北市,comparison,comparison,comparison,2023-07-01,2023-07-01,confirmed,Existing integrated Taipei-New Taipei pass; upgraded on July 1
+基隆市,treatment,treatment,treatment,2023-07-01,2023-07-01,not_located,First regional TPASS July 1; no prior integrated pass located
+桃園市,treatment,treatment,treatment,2023-07-01,2023-07-01,not_located,Existing single-mode Metro pass does not meet integrated-pass definition
+苗栗縣,treatment,treatment,treatment,2023-07-01,2023-07-01,not_located,First regional TPASS July 1; no prior integrated pass located
+彰化縣,treatment,treatment,treatment,2023-07-01,2023-07-01,not_located,First regional TPASS July 1; no prior integrated pass located
+南投縣,treatment,treatment,treatment,2023-07-01,2023-07-01,not_located,First regional TPASS July 1; no prior integrated pass located
+臺南市,excluded,treatment,treatment,2023-05-31,2023-07-01,unverified,Early local TPASS; omit transition period in expanded sample
+屏東縣,excluded,treatment,treatment,2023-06-15,2023-07-01,unverified,Early local TPASS; omit transition period in expanded sample
+高雄市,excluded,excluded,treatment,2023-04-27,2023-07-01,confirmed,Existing MeNGo integrated pass and early TPASS; legacy diagnostic only
+臺中市,excluded,excluded,excluded,2023-07-01,2023-07-01,not_located,Prior bus discount is not an integrated pass; conditional sensitivity after data discontinuity audit and additional controls
