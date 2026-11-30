@@ -18,5 +18,5 @@ Working record for the TPASS and motorcycle crash study. Update this document as
 
 ## Current status
 
-- The main outcome and sample are fixed; the first pretrend diagnostics and regression have not yet been completed.
+- The main outcome and sample are fixed. The first pretrend diagnostic reveals a rising pre-policy treatment–comparison gap (monthly slope 0.008414; conventional OLS p-value 0.0326). This raises a parallel-trends concern but is not definitive, particularly given possible serial correlation. See [pretrend results](../../figures/PRETREND_RESULTS.md). The main DiD regression has not yet been completed.
 - Cross-county commuting is retained as an interpretation limitation rather than a required additional dataset for the current analysis.

@@ -4,6 +4,7 @@
 .Ruserdata
 .DS_Store
 data/raw/*
+/data/raw.zip
 !data/raw/.gitkeep
 data/intermediate/*
 !data/intermediate/.gitkeep
