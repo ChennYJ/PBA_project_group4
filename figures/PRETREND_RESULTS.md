@@ -1,7 +1,7 @@
 # Pre-policy trend diagnostics
 
-**Date:** 2026-11-30  
-**Script:** [`R/06_pretrend_check.R`](../R/06_pretrend_check.R)  
+**Date:** 2026-11-30\
+**Script:** [`R/06_pretrend_check.R`](../R/06_pretrend_check.R)\
 **Status:** Preliminary diagnostic, before estimating the main DiD model.
 
 ## 1. Purpose and sample
@@ -28,10 +28,10 @@ Both groups exhibit broadly similar short-term fluctuations, including a pronoun
 The gap is calculated as the treatment group's monthly mean rate minus the comparison group's monthly mean rate. It fluctuates considerably and appears to increase during the pre-policy period.
 
 | Pre-policy period | Months | Mean gap |
-| --- | ---: | ---: |
-| 2021 | 12 | 1.20 |
-| 2022 | 12 | 1.30 |
-| January–June 2023 | 6 | 1.32 |
+|-------------------|-------:|---------:|
+| 2021              |     12 |     1.20 |
+| 2022              |     12 |     1.30 |
+| January–June 2023 |      6 |     1.32 |
 
 ### Figure 5. Pre-policy gap and fitted linear trend
 
@@ -43,22 +43,22 @@ The fitted line slopes upward. The estimated gap rises from approximately 1.145 
 
 The regression uses only pre-policy monthly gaps:
 
-```r
+``` r
 lm(gap ~ month_index, data = pre_gap)
 ```
 
 `month_index` equals 1 for January 2021 and 30 for June 2023.
 
-| Statistic | Estimate |
-| --- | ---: |
-| Intercept | 1.136265 |
-| Monthly trend coefficient | 0.008414 |
-| Conventional OLS standard error | 0.003743 |
+| Statistic                            |             Estimate |
+|--------------------------------------|---------------------:|
+| Intercept                            |             1.136265 |
+| Monthly trend coefficient            |             0.008414 |
+| Conventional OLS standard error      |             0.003743 |
 | Conventional 95% confidence interval | [0.000747, 0.016081] |
-| t statistic | 2.248 |
-| Conventional p-value | 0.0326 |
-| R-squared | 0.1529 |
-| Monthly observations | 30 |
+| t statistic                          |                2.248 |
+| Conventional p-value                 |               0.0326 |
+| R-squared                            |               0.1529 |
+| Monthly observations                 |                   30 |
 
 The slope indicates an average fitted increase of 0.0084 daily crashes per 100,000 residents in the treatment–comparison gap per month. Although the monthly magnitude is small, the fitted change over 29 months is approximately 0.244. Its practical relevance should be assessed relative to the subsequent policy-effect estimate.
 
@@ -70,7 +70,7 @@ The comparison counties also received TPASS; consequently, any subsequent DiD es
 
 ## 5. Next steps
 
-- Retain the prespecified main sample and report the baseline and weather/closure-adjusted fixed-effects DiD estimates, with cautious causal interpretation.
+- Retain the prespecified main sample and report the baseline and weather/closure-adjusted DiD estimates, with cautious causal interpretation. The initial OLS models are documented in [DID_RESULTS.md](DID_RESULTS.md); fixed effects remain a potential extension.
 - Compare the magnitude of the estimated policy coefficient with the observed pre-policy trend.
 - Further investigate county-level trends and a pre-policy event study; consider prespecified alternative windows or differential-trend sensitivity analyses without selecting specifications for significance.
 - Account for within-county dependence and the small number of county clusters when evaluating uncertainty.
