@@ -1,0 +1,2 @@
+model,did,boot_se,ci_low,ci_high,B,block
+(3) County & date FE [main],0.10484531502886292,0.04879152469608759,0.010269478116533722,0.19572154234109546,999,calendar month (47 blocks)
